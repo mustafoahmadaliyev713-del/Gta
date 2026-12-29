@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'uz.yozyovon.game'
+  compileSdk 34
+  defaultConfig { applicationId 'uz.yozyovon.game'; minSdk 24; targetSdk 34; versionCode 1; versionName '0.1' }
+}

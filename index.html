@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Yozyovon City</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;font:14px sans-serif;color:#fff;touch-action:none;user-select:none;background:#000}
+.p{position:fixed;background:#0009;border-radius:8px;padding:6px 10px}
+#hud{top:8px;left:8px}#mis{top:8px;left:50%;transform:translateX(-50%);white-space:nowrap}
+#map{position:fixed;top:8px;right:8px;width:110px;height:110px;border-radius:50%;border:2px solid #fff;background:#243}
+#joy{position:fixed;left:24px;bottom:24px;width:120px;height:120px;border-radius:50%;background:#fff3;border:2px solid #fff8}
+#knob{position:absolute;left:35px;top:35px;width:50px;height:50px;border-radius:50%;background:#fffc}
+#btns{position:fixed;right:12px;bottom:12px;display:grid;grid-template-columns:repeat(3,66px);gap:8px}
+button{height:52px;border-radius:26px;border:1px solid #fff9;background:#000a;color:#fff;font-size:12px}
+#menu{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);display:none;max-height:80%;overflow:auto;min-width:240px}
+#menu button{display:block;width:100%;margin:5px 0;height:40px}
+</style></head><body>
+<div id="hud" class="p"></div><div id="mis" class="p"></div><canvas id="map" width="110" height="110"></canvas>
+<div id="joy"><div id="knob"></div></div>
+<div id="btns"><button id="bE">Kirish / Chiqish</button><button id="bJ">Sakrash</button><button id="bF">Oʻq otish</button><button id="bW">Qurol</button><button id="bM">Menyu</button><button id="bR">Yugurish</button></div>
+<div id="menu" class="p"></div>
+<script src="three.min.js"></script><script src="game.js"></script></body></html>
